@@ -98,7 +98,7 @@ principles, every animation computed in open Python.
 Fourier gave the frequencies → eigenvalues gave the shapes → the wave
 equation makes them move.
 
-▶ Video: [ADD LINK]
+▶ Video: (https://youtu.be/Nw6bQ_J4xlY)
 📺 Channel / playlist: [ADD LINK]
 
 ---
